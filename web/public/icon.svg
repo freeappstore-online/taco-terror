@@ -1,1 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="64" fill="#2563eb"/><path d="M160 160h192v48H208v48h120v48H208v48h-48z" fill="white"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="#1e1b4b"/>
+  <!-- Taco shell (outer) -->
+  <path d="M80 300 Q256 80 432 300 Z" fill="#f59e0b" stroke="#d97706" stroke-width="8"/>
+  <!-- Taco shell (inner shadow) -->
+  <path d="M100 300 Q256 110 412 300 Z" fill="#fbbf24"/>
+  <!-- Lettuce -->
+  <ellipse cx="180" cy="295" rx="40" ry="18" fill="#22c55e" transform="rotate(-10 180 295)"/>
+  <ellipse cx="256" cy="285" rx="45" ry="18" fill="#16a34a"/>
+  <ellipse cx="332" cy="295" rx="40" ry="18" fill="#22c55e" transform="rotate(10 332 295)"/>
+  <!-- Meat -->
+  <ellipse cx="200" cy="308" rx="35" ry="14" fill="#92400e"/>
+  <ellipse cx="260" cy="300" rx="38" ry="14" fill="#78350f"/>
+  <ellipse cx="318" cy="308" rx="35" ry="14" fill="#92400e"/>
+  <!-- Tomato -->
+  <circle cx="220" cy="296" r="10" fill="#ef4444"/>
+  <circle cx="290" cy="290" r="10" fill="#dc2626"/>
+  <!-- Cheese -->
+  <ellipse cx="250" cy="310" rx="50" ry="10" fill="#fde68a" opacity="0.9"/>
+  <!-- Creepy eye -->
+  <circle cx="256" cy="380" r="30" fill="#1f2937" stroke="#ef4444" stroke-width="3"/>
+  <circle cx="256" cy="380" r="18" fill="#dc2626"/>
+  <circle cx="256" cy="380" r="10" fill="#000"/>
+  <circle cx="261" cy="375" r="4" fill="#fff" opacity="0.8"/>
+</svg>
